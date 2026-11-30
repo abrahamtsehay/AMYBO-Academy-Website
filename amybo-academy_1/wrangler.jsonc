@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "amybo-academy",
+  "name": "amybo-academy-website",
   "main": ".open-next/worker.js",
   // Date of the Workers runtime behaviour this app was tested against.
   "compatibility_date": "2026-11-28",
@@ -16,7 +16,7 @@
   "observability": { "enabled": true },
 
   // Lets the Worker call itself for background revalidation.
-  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "amybo-academy" }],
+ "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "amybo-academy-website" }],
 
   // Incremental cache storage (create the bucket once: see DEPLOY-CLOUDFLARE.md).
   "r2_buckets": [{ "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "amybo-academy-cache" }],
