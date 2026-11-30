@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Trimmed copy of the real AMYBO Academy channel feed (captured 2026-11-30), descriptions shortened. Used by tests. -->
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCV2ucdOUAuNnJWY3piKQstA"/>
+ <id>yt:channel:V2ucdOUAuNnJWY3piKQstA</id>
+ <yt:channelId>V2ucdOUAuNnJWY3piKQstA</yt:channelId>
+ <title>Amybo Academy</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCV2ucdOUAuNnJWY3piKQstA"/>
+ <author>
+  <name>Amybo Academy</name>
+  <uri>https://www.youtube.com/channel/UCV2ucdOUAuNnJWY3piKQstA</uri>
+ </author>
+ <published>2025-12-21T07:54:04+00:00</published>
+ <entry>
+  <id>yt:video:BCb35a_Yh-o</id>
+  <yt:videoId>BCb35a_Yh-o</yt:videoId>
+  <yt:channelId>UCV2ucdOUAuNnJWY3piKQstA</yt:channelId>
+  <title>በአዲሱ GOOGLE FLOW የ15 ሴኮንድ ቪዲዮ እንዴት መስራት እንችላለን?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=BCb35a_Yh-o"/>
+  <author>
+   <name>Amybo Academy</name>
+   <uri>https://www.youtube.com/channel/UCV2ucdOUAuNnJWY3piKQstA</uri>
+  </author>
+  <published>2026-11-27T16:34:44+00:00</published>
+  <updated>2026-11-28T08:44:31+00:00</updated>
+  <media:group>
+   <media:title>በአዲሱ GOOGLE FLOW የ15 ሴኮንድ ቪዲዮ እንዴት መስራት እንችላለን?</media:title>
+   <media:content url="https://www.youtube.com/v/BCb35a_Yh-o?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/BCb35a_Yh-o/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Learn how to create a 15-second AI video with Google Flow and upscale it from 360p to 720p. In this Amharic tutorial, I’ll show you how to open Google Flow, generate your clip, and improve its resolution before sharing it as a YouTube Short</media:description>
+   <media:community>
+    <media:starRating count="9" average="5.00" min="1" max="5"/>
+    <media:statistics views="213"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:n1zpYvAlbI0</id>
+  <yt:videoId>n1zpYvAlbI0</yt:videoId>
+  <yt:channelId>UCV2ucdOUAuNnJWY3piKQstA</yt:channelId>
+  <title>በTIKTOK viral የሆነዉን የአፄዎቹን ጭፈራ እንዴት እንደሚሰራ ላሳያችሁ</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=n1zpYvAlbI0"/>
+  <author>
+   <name>Amybo Academy</name>
+   <uri>https://www.youtube.com/channel/UCV2ucdOUAuNnJWY3piKQstA</uri>
+  </author>
+  <published>2026-11-26T15:44:56+00:00</published>
+  <updated>2026-11-29T02:36:41+00:00</updated>
+  <media:group>
+   <media:title>በTIKTOK viral የሆነዉን የአፄዎቹን ጭፈራ እንዴት እንደሚሰራ ላሳያችሁ</media:title>
+   <media:content url="https://www.youtube.com/v/n1zpYvAlbI0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/n1zpYvAlbI0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Learn how to use AI character swap to put yourself in the Ethiopian emperors’ dance video. In this Amharic tutorial, I show you how to replace a dancer or singer in a reference video with your own photo while keeping the performer’s movemen</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="157"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:w09Xe9V8g9Y</id>
+  <yt:videoId>w09Xe9V8g9Y</yt:videoId>
+  <yt:channelId>UCV2ucdOUAuNnJWY3piKQstA</yt:channelId>
+  <title>GOOGLE FLOW የማይታመን አዲስ ለዉጥ አደረገ |GOOGLE FLOW NEW FEATURE</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=w09Xe9V8g9Y"/>
+  <author>
+   <name>Amybo Academy</name>
+   <uri>https://www.youtube.com/channel/UCV2ucdOUAuNnJWY3piKQstA</uri>
+  </author>
+  <published>2026-11-25T12:49:04+00:00</published>
+  <updated>2026-11-28T18:12:33+00:00</updated>
+  <media:group>
+   <media:title>GOOGLE FLOW የማይታመን አዲስ ለዉጥ አደረገ |GOOGLE FLOW NEW FEATURE</media:title>
+   <media:content url="https://www.youtube.com/v/w09Xe9V8g9Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/w09Xe9V8g9Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🚀 Discover the new Google Flow features and learn how to create AI videos with consistent character voices across multiple scenes!
+
+In this step-by-step Amharic tutorial, I'll show you how to use Google Flow, explore its new features, and </media:description>
+   <media:community>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
+    <media:statistics views="531"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gPcG-pRDDPo</id>
+  <yt:videoId>gPcG-pRDDPo</yt:videoId>
+  <yt:channelId>UCV2ucdOUAuNnJWY3piKQstA</yt:channelId>
+  <title>አዲሱ ገንዘብ የሚሰራበት መንገድ፡ በAI Short Drama በመስራት|How to make money using short dramas</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=gPcG-pRDDPo"/>
+  <author>
+   <name>Amybo Academy</name>
+   <uri>https://www.youtube.com/channel/UCV2ucdOUAuNnJWY3piKQstA</uri>
+  </author>
+  <published>2026-11-20T14:52:26+00:00</published>
+  <updated>2026-11-21T08:57:46+00:00</updated>
+  <media:group>
+   <media:title>አዲሱ ገንዘብ የሚሰራበት መንገድ፡ በAI Short Drama በመስራት|How to make money using short dramas</media:title>
+   <media:content url="https://www.youtube.com/v/gPcG-pRDDPo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gPcG-pRDDPo/hqdefault.jpg" width="480" height="360"/>
+   <media:description>🔥 Black Friday Sale, get up to 65% off Higgsfield plans 👉https://higgsfield.ai/s/higgsfield-ai-short-drama-yt-amybo-abraham-BgVlPi
+
+Learn how to create an AI short drama using Claude AI and Higgsfield Drama Studio. In this Amharic tutoria</media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="134"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
