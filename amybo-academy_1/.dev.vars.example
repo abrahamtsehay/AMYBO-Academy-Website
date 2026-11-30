@@ -1,0 +1,9 @@
+# Local secrets for `npm run preview:cf` (Wrangler reads .dev.vars).
+# Copy to .dev.vars — it is git-ignored. Never commit real keys.
+# NEXT_PUBLIC_* values must be in .env.local instead (they are read at build time).
+SUPABASE_SERVICE_ROLE_KEY=
+YOUTUBE_API_KEY=
+RESEND_API_KEY=
+CONTACT_TO_EMAIL=
+CONTACT_FROM_EMAIL=
+TURNSTILE_SECRET_KEY=

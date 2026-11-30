@@ -1,0 +1,39 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "amybo-academy",
+  "main": ".open-next/worker.js",
+  // Date of the Workers runtime behaviour this app was tested against.
+  "compatibility_date": "2026-11-28",
+  // nodejs_compat: Node.js APIs used by Next.js and Supabase.
+  // global_fetch_strictly_public: fetch() to a hostname always goes to the public
+  // internet, never to another Worker on the same zone.
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "upload_source_maps": true,
+  "observability": { "enabled": true },
+
+  // Lets the Worker call itself for background revalidation.
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "amybo-academy" }],
+
+  // Incremental cache storage (create the bucket once: see DEPLOY-CLOUDFLARE.md).
+  "r2_buckets": [{ "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "amybo-academy-cache" }],
+
+  "durable_objects": {
+    "bindings": [
+      { "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" },
+      { "name": "NEXT_TAG_CACHE_DO_SHARDED", "class_name": "DOShardedTagCache" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler", "DOShardedTagCache"] }],
+
+  // Runtime settings are NOT stored here:
+  //  - Secrets (SUPABASE_SERVICE_ROLE_KEY, YOUTUBE_API_KEY, RESEND_API_KEY, TURNSTILE_SECRET_KEY):
+  //    `npx wrangler secret put NAME` or Dashboard → Workers → amybo-academy → Settings → Variables and Secrets.
+  //  - Plain values (CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL): same dashboard page, type "Text".
+  //  - NEXT_PUBLIC_* values are baked in at BUILD time: set them as build variables.
+  // "keep_vars" stops a deploy from deleting variables you added in the dashboard.
+  "keep_vars": true
+}
